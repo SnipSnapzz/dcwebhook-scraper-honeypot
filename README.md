@@ -27,3 +27,4 @@ No legitimate Discord webhook or production infrastructure is being exposed.
 ## Timeline
 
 - 11/22/2026: Experiment started
+- 12/07/2026: An automated webhook scanner spammed the webhook. I rotated the webhook only 40 minutes later!
